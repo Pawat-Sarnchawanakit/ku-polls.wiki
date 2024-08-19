@@ -6,7 +6,7 @@ Revised: 19 Aug 2024
 ## Statement of Work
 
 The project will produce a web application for conducting polls and surveys that satisfies 
-the requirements as specified in [Requirements]().  
+the requirements as specified in [Requirements](https://github.com/Pawat-Sarnchawanakit/ku-polls/wiki/Requirements).  
 The application will be written in Python and runnable
 on Windows, Linux, or MacOS hosts containing the required software.
 
@@ -21,8 +21,8 @@ Project documents and technical documents are stored in the project wiki on Gith
 
 Project documents include:
 - Project Plan
-- [Requirements]()
-- [Vision and Scope]() statement
+- [Requirements](https://github.com/Pawat-Sarnchawanakit/ku-polls/wiki/Requirements)
+- [Vision and Scope](https://github.com/Pawat-Sarnchawanakit/ku-polls/wiki/Vision) statement
 - Iteration Plan for each iteration
 - Summary of Retrospectives
 - Software design documents
