@@ -3,6 +3,7 @@ The requirements for this project is as follows:
  - The user is able to preview their poll while creating them.
  - The user is able to view their created polls.
  - The user is able to answer questions and submit the answers in the created polls.
+ - The user is able to delete their response while the poll is still accepting responses.
  - The polls may be marked as required for authentication.
  - A visitor may authenticate using login buttons available in most pages.
  - Authenticated users can change their answers.
